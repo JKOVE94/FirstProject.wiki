@@ -5,7 +5,7 @@ Welcome to the FirstProject wiki!
 </tr>
 </table>
 
-## 6) private ConcurrentLinkedQueue<String> logBuffer = new ConcurrentLinkedQueue<>();
+## 6) private ConcurrentLinkedQueue&lt;String&gt; logBuffer = new ConcurrentLinkedQueue<>();
 
 ```java title="test"
 hello
