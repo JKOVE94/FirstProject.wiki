@@ -1,4 +1,5 @@
 # 리스트
-[[Home]]
-[[Home-test]]
-[[test2]]
+- [[Home]]
+- [[Home-test]]
+- [[test2]]
+---
