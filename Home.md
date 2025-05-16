@@ -5,7 +5,7 @@ Welcome to the FirstProject wiki!
 <a href="_test2">a태그 테스트</a>
 
 [linktst2](test/_test.test)
-<a href="test/_test.test">a태그 테스트 (test/_test.test)</a>
+<a href="test/_test3">a태그 테스트 (test/_test3)</a>
 
 [linktst3](test/test2/_test.test3)
-<a href="test/test2/_test.test3">a태그 테스트 (test/test2/_test.test3)</a>
+<a href="test/test2/_test4">a태그 테스트 (test/test2/_test4)</a>
